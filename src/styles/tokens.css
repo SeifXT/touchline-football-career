@@ -1,0 +1,73 @@
+:root {
+  /* Palette — Floodlit Matchday Editorial Dark */
+  --bg-pitch: #0c1014;
+  --bg-surface: #141a21;
+  --bg-elevated: #1c242e;
+  --bg-input: #0f141a;
+  --bg-hover: #232d3a;
+  --border-subtle: #2a3544;
+  --border-strong: #3d4c60;
+
+  /* Text (all >= 4.5:1 on surfaces) */
+  --text-primary: #f1f5f9;
+  --text-secondary: #b0bece;
+  --text-muted: #8b9bb0;
+
+  /* Accents — NO purple/violet, NO neon glow */
+  --emerald-fill: #059669;
+  --emerald-hover: #047857;
+  --emerald-text: #34d399;
+  --emerald-tint: rgba(5, 150, 105, 0.14);
+
+  --amber-fill: #d97706;
+  --amber-hover: #b45309;
+  --amber-text: #fbbf24;
+  --amber-tint: rgba(217, 119, 6, 0.14);
+
+  --red-fill: #dc2626;
+  --red-hover: #b91c1c;
+  --red-text: #f87171;
+  --red-tint: rgba(220, 38, 38, 0.14);
+
+  --sky-fill: #0284c7;
+  --sky-text: #38bdf8;
+  --sky-tint: rgba(2, 132, 199, 0.14);
+
+  --chalk: #e2e8f0;
+  --on-solid: #ffffff;
+
+  /* Typography */
+  --font-display: 'Barlow Condensed', system-ui, -apple-system, sans-serif;
+  --font-body: 'Source Sans 3', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & Spacing (4/8px rhythm) */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Layout */
+  --sidebar-width: 240px;
+  --bottom-nav-height: 68px;
+  --tap-min: 48px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+
+  /* Z-index scale */
+  --z-base: 0;
+  --z-sticky: 20;
+  --z-nav: 40;
+  --z-modal: 100;
+  --z-toast: 200;
+}
